@@ -62,22 +62,32 @@ Generation and scalable software architectures.
 
 ## Featured Projects
 
-| Project | Description | Core Technologies |
+| Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| PAIMANA Intelligence | Predictive risk analytics and RAG-based infrastructure assistant | ML, RAG, React, FastAPI |
-| VoxLead AI | Autonomous multilingual AI sales voice agent | Ollama, FAISS, FastAPI |
-| AI-Native CRM | Intelligent CRM with hybrid retrieval and campaign automation | TypeScript, PostgreSQL, RAG |
-| GenAI Content Transformation | Fine-tuned transformer for intelligent content transformation | CodeT5, Transformers |
-| RailGuard AI | Real-time railway crowd monitoring system | YOLOv8, ByteTrack |
-| Gramik Price Intelligence | Agricultural price intelligence and automated alerts | ML, PostgreSQL |
+| **PAIMANA Intelligence** | Predictive analytics, infrastructure risk assessment and hybrid RAG assistant | Python, ML, FastAPI, React, Docker |
+| **VoxLead AI** | Autonomous multilingual AI sales voice agent with lead qualification and appointment booking | Ollama, FAISS, FastAPI, React |
+| **AI-Native CRM** | Intelligent CRM with hybrid retrieval, campaign automation and customer analytics | TypeScript, Node.js, PostgreSQL, React |
+| **Gramik Price Intelligence** | Agricultural price intelligence, clustering and automated WhatsApp alerts | Python, ML, FastAPI, PostgreSQL, Twilio |
 
-### Explore My Public Repositories
+---
 
-- [AI-Powered Directory Management](https://github.com/JayPathak-dev/AI-Powered-Directory-Management-System)
-- [Solar Eco](https://github.com/JayPathak-dev/Solar-Eco)
-- [Telemedicine Sentiment Analysis](https://github.com/JayPathak-dev/Telemedicine-Feedback-Sentiment-Analysis)
-- [Home Appliance Recommender](https://github.com/JayPathak-dev/Home-Appliance-Recommender)
-- [Portfolio](https://github.com/JayPathak-dev/Portfolio)
+## Explore My Public Repositories
+
+| Project | Repository |
+| :--- | :--- |
+| PAIMANA Intelligence | [View Repository](PAIMANA_REPO_URL) |
+| VoxLead AI | [View Repository](VOXLEAD_REPO_URL) |
+| AI-Native CRM | [View Repository](CRM_REPO_URL) |
+| Gramik Price Intelligence | [View Repository](GRAMIK_REPO_URL) |
+| AI-Powered Directory Management | [View Repository](https://github.com/JayPathak-dev/AI-Powered-Directory-Management-System) |
+| Solar Eco | [View Repository](https://github.com/JayPathak-dev/Solar-Eco) |
+| Telemedicine Sentiment Analysis | [View Repository](https://github.com/JayPathak-dev/Telemedicine-Feedback-Sentiment-Analysis) |
+| Home Appliance Recommender | [View Repository](https://github.com/JayPathak-dev/Home-Appliance-Recommender) |
+| Personal Portfolio | [View Repository](https://github.com/JayPathak-dev/Portfolio) |
+
+
+
+[![Explore All Repositories](https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JayPathak-dev?tab=repositories)
 
 ---
 
