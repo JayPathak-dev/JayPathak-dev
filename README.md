@@ -75,9 +75,9 @@ Generation and scalable software architectures.
 
 | Project | Repository |
 | :--- | :--- |
-| PAIMANA Intelligence | [View Repository](PAIMANA_REPO_URL) |
-| VoxLead AI | [View Repository](VOXLEAD_REPO_URL) |
-| AI-Native CRM | [View Repository](CRM_REPO_URL) |
+| PAIMANA Intelligence | [View Repository](https://github.com/JayPathak-dev/Capstone) |
+| VoxLead AI | [View Repository](https://github.com/JayPathak-dev/VoxLead-AI) |
+| AI-Native CRM | [View Repository](https://github.com/JayPathak-dev/xeno-ai-crm) |
 | Gramik Price Intelligence | [View Repository](GRAMIK_REPO_URL) |
 | AI-Powered Directory Management | [View Repository](https://github.com/JayPathak-dev/AI-Powered-Directory-Management-System) |
 | Solar Eco | [View Repository](https://github.com/JayPathak-dev/Solar-Eco) |
